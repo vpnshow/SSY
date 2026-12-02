@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂山水云(SSY)**
 >
-> [访问官网](https://eoht.net/serve/airport/ssy) · [查看套餐与优惠码](https://eoht.net/serve/airport/ssy#ssy-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/ssy#ssy-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/ssy" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/ssy#ssy-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/ssy#ssy-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：琴 ¥15/月、100GB/月；64GB/月轻量套餐年付 ¥88。
 > - **使用方式**：支持兼容客户端的通用订阅；另有 100GB 一次性不限时包及 Pro 档位。
